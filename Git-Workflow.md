@@ -1,6 +1,3 @@
-Git WorkFlow
-================================================================================
-
 This will outline how to contribute to Camelot Unchained UI Repositories
 following the recommended git workflow.
 
