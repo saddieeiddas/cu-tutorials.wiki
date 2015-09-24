@@ -48,7 +48,16 @@ Notes:
 
 ***
 
-### CraftedAbilities
+### CraftedAbilities/Components
+This endpoint includes all available ability components.
+> http://hatchery.camelotunchained.com:8000/api/craftedabilities/components
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+***
+
+### CraftedAbilities/Defaults
 This endpoint includes all default abilities for each character type.
 > http://hatchery.camelotunchained.com:8000/api/craftedabilities/defaults
 
