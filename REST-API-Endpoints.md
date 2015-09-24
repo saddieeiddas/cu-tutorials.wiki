@@ -27,7 +27,58 @@ Notes:
  * Replace [channel] with the number for the correct channel (Hatchery = 4, Wyrmling = 10).
 
 ***
+## Static Game Information
+### Abilities
+This endpoint includes all available abilities and the properties for each ability.
+> http://hatchery.camelotunchained.com:8000/api/abilities
 
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+### Attributes
+This endpoint includes statistics for each attribute type.
+> http://hatchery.camelotunchained.com:8000/api/game/attributes
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+### Banes
+This endpoint includes all available banes and their statistics.
+> http://hatchery.camelotunchained.com:8000/api/game/banes
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+### Boons
+This endpoint includes all available boons and their statistics.
+> http://hatchery.camelotunchained.com:8000/api/game/boons
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+### Factions
+This endpoint includes all available factions and their base statistics.
+> http://hatchery.camelotunchained.com:8000/api/game/factions
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+ * Currently also includes all archetypes and their base statistics.
+
+### Races
+This endpoint includes all available races and their base abilities (bandage).
+> http://hatchery.camelotunchained.com:8000/api/game/races
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+### BuildingBlocks
+This endpoint includes all available building block types.
+> http://hatchery.camelotunchained.com:8000/api/buildingblocks
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+***
 ## Server Specific Information
 ### Characters
 This endpoint includes all characters associated with a loginToken on a particular server.
@@ -112,7 +163,15 @@ Notes:
  * Replace hatchery with the name of the server (e.g. 'wyrmling').
 
 ***
-## Static Game Information
+## Character Specific Information
+### CraftedAbilities
+This endpoint includes all player crafted abilities for a particular character.
+> https://hatchery.camelotunchained.com:4443/api/craftedabilities
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+ * Must include POST parameter 'loginToken' with a valid login token.
+ * Must include POST parameter 'characterID' with a valid character ID (obtained via Characters API).
 
 ***
 # Postman
