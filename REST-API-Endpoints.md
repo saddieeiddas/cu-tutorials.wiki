@@ -1,4 +1,4 @@
-This will describe the currently known REST API endpoints for Camelot Unchained and any useful information related to each.
+This describes the currently known REST API endpoints for Camelot Unchained and any useful information related to each.
 
 ## General Game-Wide Information
 ### Banners
