@@ -35,7 +35,7 @@ This endpoint includes all characters associated with a loginToken on a particul
 
 Notes:
  * Replace hatchery with the name of the server (e.g. 'wyrmling').
- * Replace [token] with a unique login token.
+ * Replace [token] with a login token obtained via the EmailLogin API.
 
 ***
 
@@ -80,6 +80,33 @@ Notes:
 ### PatchNotes
 This endpoint includes the patch notes for a particular server.
 > http://hatchery.camelotunchained.com:8000/api/patchnotes
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+***
+
+### Players
+This endpoint includes the count of online players in each faction for a particular server.
+> http://hatchery.camelotunchained.com:8000/api/game/players
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+***
+
+### SpawnPoints
+This endpoint includes the location of each faction's main spawn point (home base).
+> http://hatchery.camelotunchained.com:8000/api/game/spawnpoints
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+***
+
+### ScheduledEvents
+This endpoint includes all events scheduled for a particular server.
+> http://hatchery.camelotunchained.com:8000/api/scheduledevents
 
 Notes:
  * Replace hatchery with the name of the server (e.g. 'wyrmling').
