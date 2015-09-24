@@ -2,13 +2,45 @@ This will describe the currently known REST API endpoints for Camelot Unchained 
 
 ## REST API Endpoints
 ### General Game-Wide Information
+
+***
+
 **Banners** - This endpoint includes all banners which are displayed by the patcher.
-http://hatchery.camelotunchained.com:8000/api/banners  
+> http://hatchery.camelotunchained.com:8000/api/banners  
 
 Notes:
  * It appears that the patcher always uses 'hatchery' as the server for obtaining these banners.
 
+***
+
+**Servers** - This endpoint includes all servers currently online for a particular channel.
+> http://api.citystateentertainment.com:8001/api/servers?channelID=[id]
+
+Notes:
+ * Replace [id] with the ID for the correct channel (Hatchery = 4, Wyrmling = 10).
+
+***
+
 ### Server Specific Information
+
+***
+
+**Characters** - This endpoint includes all characters associated with a loginToken on a particular server.
+> https://hatchery.camelotunchained.com:4443/api/characters?loginToken=[token]
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+ * Replace [token] with a unique login token.
+
+***
+
+**ControlGame** - This endpoint includes all data related to the currently running control game on a particular server. This includes the current score, the game state, the time left, and capture information for each control point.
+> http://hatchery.camelotunchained.com:8000/api/game/controlgame
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
+
+***
 
 ### Static Game Information
 
