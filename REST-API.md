@@ -6,10 +6,18 @@ This will describe the currently known REST API endpoints for Camelot Unchained 
 ***
 
 **Banners** - This endpoint includes all banners which are displayed by the patcher.
-> http://hatchery.camelotunchained.com:8000/api/banners  
+> http://hatchery.camelotunchained.com:8000/api/banners
 
 Notes:
  * It appears that the patcher always uses 'hatchery' as the server for obtaining these banners.
+
+***
+
+**EmailLogin** - This endpoint allows logging in to the CSE API in order to obtain a login token.
+> https://api.citystateentertainment.com/Account/EmailLogin
+
+Notes:
+ * The 'email' and 'password' POST parameters must be supplied when accessing this endpoint.
 
 ***
 
@@ -41,6 +49,12 @@ Notes:
  * Replace hatchery with the name of the server (e.g. 'wyrmling').
 
 ***
+
+**CraftedAbilities** - This endpoint includes all default abilities for each character type.
+> http://hatchery.camelotunchained.com:8000/api/craftedabilities/defaults
+
+Notes:
+ * Replace hatchery with the name of the server (e.g. 'wyrmling').
 
 ### Static Game Information
 
